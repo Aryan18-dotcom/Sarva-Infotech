@@ -20,6 +20,10 @@ export const metadata: Metadata = {
     "software development studio", "India"
   ],
   authors: [{ name: "Aryan & Shivam" }],
+  creator: "Aryan Chheda",
+  verification: {
+    google: "-DBKZ8rR4sxMLDMjjx3d4CiAK0-b-3X32lQrybDX-j0",
+  },
   creator: "Sarva Infotech",
   alternates: { canonical: "/" },
   openGraph: {
