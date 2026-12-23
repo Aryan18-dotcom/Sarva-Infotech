@@ -8,7 +8,7 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://sarvainfotech.com";
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Sarva Infotech — Technology, thoughtfully crafted.",
+    default: "Sarva Infotech Devlopment Studio — Technology, thoughtfully crafted.",
     template: "%s | Sarva Infotech"
   },
   description:
@@ -27,13 +27,13 @@ export const metadata: Metadata = {
     locale: "en_IN",
     url: siteUrl,
     siteName: "Sarva Infotech",
-    title: "Sarva Infotech — Technology, thoughtfully crafted.",
+    title: "Sarva Infotech Development Studio — Technology, thoughtfully crafted.",
     description: "Independent software development studio. Thoughtful engineering for ambitious businesses.",
     images: [{ url: "/og-image.svg", width: 1200, height: 630, alt: "Sarva Infotech" }]
   },
   twitter: {
     card: "summary_large_image",
-    title: "Sarva Infotech — Technology, thoughtfully crafted.",
+    title: "Sarva Infotech Development Studio — Technology, thoughtfully crafted.",
     description: "Custom software, SaaS applications and digital experiences.",
     images: ["/og-image.svg"]
   },
