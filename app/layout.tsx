@@ -8,18 +8,20 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://sarvainfotech.com";
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Sarva Infotech Devlopment Studio — Technology, thoughtfully crafted.",
+    default: "Sarva Infotech Development Studio — Technology, thoughtfully crafted.",
     template: "%s | Sarva Infotech"
   },
   description:
-    "Sarva is an independent software development studio by Aryan and Shivam. We design and build custom business software, SaaS applications, websites and digital products.",
+    "Sarva is an independent software development studio by Aryan Chheda and Shivam Prajapati. We design and build custom business software, SaaS applications, websites and digital products.",
   applicationName: "Sarva Infotech",
   keywords: [
     "Sarva Infotech", "custom software development", "SaaS development",
     "web application development", "business software", "restaurant POS software",
-    "software development studio", "India"
+    "software development studio", "India", "Sarva Infotech Development Studio", "Aryan Chheda & Shivam Prajapati", "Sarva Infotech India",
+    "custom software development India", "SaaS development India", "web application development India", "business software India", "restaurant POS software India",
+    "Sarva Infotech Ahemdabad", "Sarva Infotech Ahmedabad India", "Sarva Infotech Ahmedabad India Aryan Chheda & Shivam Prajapati"
   ],
-  authors: [{ name: "Aryan & Shivam" }],
+  authors: [{ name: "Aryan Chheda & Shivam Prajapati" }],
   creator: "Sarva Infotech",
   alternates: { canonical: "/" },
   openGraph: {
@@ -57,8 +59,8 @@ const organizationSchema = {
   description: "Independent software development studio building custom software, SaaS applications and digital products.",
   foundingDate: "2026",
   founder: [
-    { "@type": "Person", name: "Aryan" },
-    { "@type": "Person", name: "Shivam" }
+    { "@type": "Person", name: "Aryan Chheda" },
+    { "@type": "Person", name: "Shivam Prajapati" }
   ],
   areaServed: "Worldwide",
   knowsAbout: ["Custom software development", "SaaS applications", "Web development", "Restaurant POS systems"]
